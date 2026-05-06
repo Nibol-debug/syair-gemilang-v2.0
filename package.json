@@ -1,0 +1,29 @@
+{
+  "devDependencies": {
+    "@tailwindcss/forms": "^0.5.11",
+    "@tailwindcss/vite": "^4.2.4",
+    "autoprefixer": "^10.5.0",
+    "postcss": "^8.5.14",
+    "tailwindcss": "^4.2.4",
+    "vite": "^8.0.10",
+    "vite-plugin-live-reload": "^3.1.0"
+  },
+  "dependencies": {
+    "alpinejs": "^3.15.12"
+  },
+  "name": "syiar-gemilang",
+  "version": "1.0.0",
+  "description": "> Sistem Informasi Akademik & ERP Sekolah — Rumah Gemilang Indonesia",
+  "main": "index.js",
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}
