@@ -1,19 +1,31 @@
 # 🏫 SyIAR Gemilang
 > Sistem Informasi Akademik & ERP Sekolah — Rumah Gemilang Indonesia
 
-**Status:** 🚧 Phase 0 — Foundation  
+**Status:** ✅ Phase 1 — Kesiswaan & RBAC Foundation SELESAI  
 **Stack:** CodeIgniter 4 • MariaDB • PHP 8.4 • Node.js • Alpine.js/Tailwind  
 **Arsitektur:** Modular • RBAC • API-Ready
 
 ---
 
-## 🎯 Tujuan Phase 0
-Membangun fondasi teknis yang solid sebelum pengembangan modul inti (Kesiswaan, CBT, dll):
-- ✅ Environment siap development
-- ✅ Struktur project modular
-- ✅ Database migration dasar (Users, Roles, Siswa)
-- ✅ Testing pipeline dengan PHPUnit
-- ✅ Dokumentasi minimal untuk onboarding tim
+## 🎯 Status Pengembangan
+
+### ✅ Phase 0 — Foundation (COMPLETED)
+- Environment development siap
+- Struktur project modular
+- Database migration dasar
+- Testing pipeline dengan PHPUnit
+
+### ✅ Phase 1 — Kesiswaan & RBAC (COMPLETED)
+- CRUD Siswa lengkap (Create, Read, Update, Delete)
+- Migration tabel: users, roles, siswa
+- Validasi backend & CSRF protection
+- UI responsif dengan Tailwind CSS
+- Routing terstruktur per modul
+
+### 🚧 Next: Phase 2 — Kepegawaian (UPCOMING)
+- CRUD Guru & Staf
+- Mapping guru ke mata pelajaran
+- Dokumen digital kepegawaian
 
 ---
 
@@ -129,11 +141,45 @@ tests/
 
 ---
 
-## 🚀 Next Steps (Phase 1)
-- [ ] CRUD Siswa + Import Excel (`phpoffice/phpspreadsheet`)
-- [ ] UI Dashboard dengan Alpine.js + Tailwind
-- [ ] Audit Logger: catat aksi sensitif (create/update/delete)
-- [ ] API Endpoint dasar untuk integrasi mobile (opsional)
+## 🚀 Next Steps (Phase 2 — Kepegawaian)
+- [ ] CRUD Guru & Staf
+- [ ] Mapping guru ke mata pelajaran
+- [ ] Dokumen digital kepegawaian
+- [ ] Dashboard personalia sederhana
+
+### 🔧 Extension Phase 1 (Backlog)
+- [ ] Import Excel massal untuk siswa (`phpoffice/phpspreadsheet`)
+- [ ] Pagination + search + filter di daftar siswa
+- [ ] Upload foto siswa
+- [ ] QR code generator untuk kartu pelajar
+- [ ] Data wali/orang tua (one-to-many relationship)
+- [ ] Fix typo: `from.php` → `form.php`
+
+---
+
+## 📄 Dokumentasi Lengkap
+
+### Laporan Phase 1
+Untuk detail lengkap implementasi Phase 1 (Kesiswaan & RBAC), lihat:
+- **[📊 PHASE1_REPORT.md](./PHASE1_REPORT.md)** — Laporan lengkap dengan ERD, test scenario, dan deployment guide
+
+### Modul yang Sudah Selesai
+| Modul | Status | Deskripsi |
+|-------|--------|-----------|
+| Kesiswaan | ✅ DONE | CRUD siswa, validasi, UI responsif |
+| RBAC Foundation | ✅ DONE | Tabel users, roles, permissions |
+| Routing Modular | ✅ DONE | Group routes per modul |
+
+### Modul dalam Rencana
+| Modul | Target | Prioritas |
+|-------|--------|-----------|
+| Kepegawaian (HRM) | Phase 2 | 🔴 High |
+| PPDB Online | Phase 3 | 🔴 High |
+| Akademik Core | Phase 4 | 🟡 Medium |
+| CBT Ujian Online | Phase 5 | 🟡 Medium |
+| Penilaian & E-Rapor | Phase 6 | 🟡 Medium |
+| Keuangan (SPP) | Phase 7 | 🟢 Low |
+| Inventaris (Asset) | Phase 8 | 🟢 Low |
 
 ---
 
